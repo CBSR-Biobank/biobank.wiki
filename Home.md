@@ -2,7 +2,7 @@ The BioBank software system allows for tracking the receipt, processing and stor
 
 # Download - BioBank Client Software
 
-The current Biobank client version is 3.2.3. Microsoft Windows 7 or XP users can downlod the client software from here:
+The current Biobank client version is 3.2.3. Microsoft Windows 7 or XP users can download the client software from here:
 
 * Micorsoft Windows installer: [BioBank2Installer-3.2.3.exe](https://github.com/downloads/cbsrbiobank/biobank/BioBankInstaller-3.2.3_with_jre.exe).
 
