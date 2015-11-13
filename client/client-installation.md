@@ -1,8 +1,12 @@
+> [[Wiki|Home]] ▸ **Client Installation**
+
+The current version of the Biobank client is *3.10.0*.
+
 Please follow these instructions to install the Biobank client
 software. These instructions apply for the following operating
 systems: Microsoft Windows, Apple Mac OSX, and Linux.
 
-## Microsoft Windows
+# Microsoft Windows #
 
 The client software for Microsoft Windows is bundled with the correct
 version of the Java Runtime Enviroment (JRE) to make the installation
@@ -101,4 +105,4 @@ command line: `/opt/BioBank_v3.10.0/BioBank/BioBank &`.*
 ## Firewall Information
 
 Please see the following document for details regarding the ports that the client software needs
-access to: [Firewall information](firewall_information.md).
+access to: [[Firewall information|firewall-information]].
