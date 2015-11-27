@@ -55,10 +55,10 @@ provided by BioBank.
   1. [[Client Installation|client-installation]]: Information for
   installing the Biobank client desktop application.
 
-1. Development
+1. [[Development|development-environment]]
 
   1. [[Building the client|client-build]]: Information for
   building the client for different platforms.
 
-  1. [[Server Maintenance Mode|server_maintenance]]: Prevents
+  1. [[Server Maintenance Mode|server-maintenance-mode]]: Prevents
   users from logging in to a server that is under maintenance.
