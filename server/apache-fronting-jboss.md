@@ -106,6 +106,8 @@ Usa a TLS/SSL certificate from
     ./letsencrypt-auto --apache -d biobank.cbsr.ualberta.ca
     ```
 
+    Replace `biobank.cbsr.ualberta.ca` with your server's full DNS name.
+
 1.  Set up auto renewal
 
     ```sh
@@ -138,7 +140,8 @@ multiple of 64, and can only range from 512 to 1024 (inclusive)
 ```
 
 Add the following to the end of the first certificate file you have
-configured using the SSLCertificateFile directive.
+configured using the SSLCertificateFile directive in
+`/etc/apache2/sites-enabled/default-ssl.conf`.
 
 ```
 -----BEGIN DH PARAMETERS-----
