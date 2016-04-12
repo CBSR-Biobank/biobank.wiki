@@ -99,4 +99,54 @@ Usa a TLS/SSL certificate from
     sudo git clone https://github.com/letsencrypt/letsencrypt /opt/letsencrypt
     ```
 
-2. Set up the SSL certificate
+1. Set up the SSL certificate.
+
+    ```sh
+    cd /opt/letsencrypt
+    ./letsencrypt-auto --apache -d biobank.cbsr.ualberta.ca
+    ```
+
+1.  Set up auto renewal
+
+    ```sh
+    ./letsencrypt-auto renew
+    ```
+
+    Now edit the crontab file:
+
+    ```sh
+    sudo crontab -e
+    ```
+
+    Add the following line to the end of the file:
+
+    ```
+    30 2 * * 1 /opt/letsencrypt/letsencrypt-auto renew >> /var/log/le-renew.log
+    ```
+
+    This will run a cron job every Monday at 2:30 AM and renew the
+    certificate if it has expired. A log of the command's excution is
+    saved to `/var/log/le-renew.log`.
+
+If you cannot log in with the client and get the error
+
+```
+java.lang.RuntimeException: Could not generate DH keypair and
+java.security.InvalidAlgorithmParameterException: Prime size must be
+multiple of 64, and can only range from 512 to 1024 (inclusive)
+/var/log/le-renew.log
+```
+
+Add the following to the end of the first certificate file you have
+configured using the SSLCertificateFile directive.
+
+```
+-----BEGIN DH PARAMETERS-----
+MIGHAoGBAP//////////yQ/aoiFowjTExmKLgNwc0SkCTgiKZ8x0Agu+pjsTmyJR
+Sgh5jjQE3e+VGbPNOkMbMCsKbfJfFDdP4TVtbVHCReSFtXZiXn7G9ExC6aY37WsL
+/1y29Aa37e44a/taiZ+lrp8kEXxLH+ZJKGZR7OZTgf//////////AgEC
+-----END DH PARAMETERS-----
+```
+
+For the server at `biobank.cbsr.ualberta.ca` this was added to the
+file `/etc/letsencrypt/live/biobank.cbsr.ualberta.ca/cert.pem`.
