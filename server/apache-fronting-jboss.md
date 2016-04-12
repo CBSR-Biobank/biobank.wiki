@@ -85,4 +85,18 @@ Application running under JBoss.
     /etc/init.d/jboss start
     ```
 
-For more SSL certificate info see `/usr/share/doc/apache2/README.Debian.gz`.
+For more SSL certificate info see
+`/usr/share/doc/apache2/README.Debian.gz`.
+
+# SSL Certificate for Apache
+
+Usa a TLS/SSL certificate from
+[Let’s Encrypt](https://letsencrypt.org/) for the Apache server.
+
+1. Download the Let's Encrypt client from its official repository.
+
+    ```sh
+    sudo git clone https://github.com/letsencrypt/letsencrypt /opt/letsencrypt
+    ```
+
+2. Set up the SSL certificate
