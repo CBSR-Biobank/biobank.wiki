@@ -14,7 +14,7 @@ on port *80*.
 
 For CBSR these servers are:
 
-1. The Biobank Server is at https://biobank.csbr.ualberta.ca/.
+1. The Biobank Server is at https://biobank.cbsr.ualberta.ca/.
 2. The Software Update server is at http://aicml-med.cs.ualberta.ca/
 
 Note that depending on the installation, these servers may **not** be
