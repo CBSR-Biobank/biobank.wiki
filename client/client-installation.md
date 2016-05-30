@@ -32,7 +32,7 @@ Biobank client will not overwrite your current Java installation.
 
 1.  Download the client from here:
 
-    [Biobank v3.10.3 MS Windows Client](http://aicml-med.cs.ualberta.ca/CBSR/Biobank_v3.10.3/BioBank-3.10.3-win32.win32.x86.zip)
+    [Biobank v3.10.3 MS Windows Client](https://aicml-med.cs.ualberta.ca/CBSR/Biobank_v3.10.3/BioBank-3.10.3-win32.win32.x86.zip)
 
 1.  Using *Windows Explorer*, navigate to the folder where the file was
     downloaded to, right click on the file, and select **Extract
@@ -75,17 +75,17 @@ you are running the 64 bit version of the operating system.
 
     *For example, this can be `/opt/BioBank_v3.10.3`.*
 
-1.  Please download the client that matches your computer's operating
-    system from here:
-
-    [Biobank v3.10.3](http://aicml-med.cs.ualberta.ca/CBSR/Biobank_v3.10.3/)
-
 1.  Move the file downloaded in the previous step to your *client
     directory* and extract it (the client software file is a ZIP
     archive). After unzipping, your *client directory* should have a
     `BioBank` sub directory.
 
     *I.e. you will have a directory named `/opt/BioBank_v3.10.3/BioBank`.*
+
+1.  Please download the client that matches your computer's operating
+    system from here:
+
+    [Biobank v3.10.3](https://aicml-med.cs.ualberta.ca/CBSR/Biobank_v3.10.3/)
 
 1.  You need to install a Java 6 runtime environment that corresponds
     to their operating system. Please see the following web page for
