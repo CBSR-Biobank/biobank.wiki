@@ -208,7 +208,7 @@ and selecting the appropriate link. The user name is **admin** and the
 password is what was entered into the `configure` script when it was
 run.
 
-##Optional
+## Optional
 
 The installation of the following packages is optional, but makes the
 server more secure if it's open to the world.
