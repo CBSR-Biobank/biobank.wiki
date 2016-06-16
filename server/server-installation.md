@@ -207,3 +207,42 @@ https://_IP_or_DN_/
 and selecting the appropriate link. The user name is **admin** and the
 password is what was entered into the `configure` script when it was
 run.
+
+##Optional
+
+The installation of the following packages is optional, but makes the
+server more secure if it's open to the world.
+
+### fail2ban
+
+fail2ban is a great package that actively blocks suspicious activity
+as it occurs. From their
+[wiki](http://www.fail2ban.org/wiki/index.php/Main_Page) Fail2ban
+scans log files (e.g. `/var/log/apache/error_log`) and bans IPs that
+show the malicious signs -- too many password failures, seeking for
+exploits, etc... It does this by adding rules to `iptables`.
+
+```sh
+sudo apt-get install fail2ban
+```
+
+### Logwatch
+
+Log management is an area consisting mostly of search, log rotation /
+retention and reporting. Logwatch is an application that helps with
+simple log management by daily analyzing and reporting a short digest
+from activities taking place on your machine.
+
+```sh
+sudo apt-get install -y logwatch
+```
+
+Follow the instructions
+[here](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-logwatch-log-analyzer-and-reporter-on-a-vps)
+to install.
+
+The following entry can be used as a cron job:
+
+```
+00 02 * * * /usr/sbin/logwatch --output mail --mailto you@example.com --detail high
+```
