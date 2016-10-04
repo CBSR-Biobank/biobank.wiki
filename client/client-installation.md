@@ -25,14 +25,14 @@ Biobank client will not overwrite your current Java installation.
     in the steps below.
 
     *For example, this can be
-    `C:\Users\_userid_\Desktop\BioBank_v3.10.3`, where `_userid_` is
+    `C:\Users\_userid_\Desktop\BioBank_v3.10.4`, where `_userid_` is
     your Windows user id.* If your user ID is `user1`, then your
     *client folder* folder is at
-    `C:\Users\user1\Desktop\BioBank_v3.10.3`.
+    `C:\Users\user1\Desktop\BioBank_v3.10.4`.
 
 1.  Download the client from here:
 
-    [Biobank v3.10.3 MS Windows Client](https://aicml-med.cs.ualberta.ca/CBSR/Biobank_v3.10.3/BioBank-3.10.3-win32.win32.x86.zip)
+    [Biobank v3.10.4 MS Windows Client](https://aicml-med.cs.ualberta.ca/CBSR/Biobank_v3.10.x/client_v3.10.4/BioBank-3.10.4-win32.win32.x86.zip)
 
 1.  Using *Windows Explorer*, navigate to the folder where the file was
     downloaded to, right click on the file, and select **Extract
@@ -46,19 +46,19 @@ Biobank client will not overwrite your current Java installation.
     should contain a folder named `BioBank`.
 
     *I.e. you will now have the
-    `C:\Users\_userid_\Desktop\BioBank_v3.10.3\BioBank` folder.*
+    `C:\Users\_userid_\Desktop\BioBank_v3.10.4\BioBank` folder.*
 
 1.  If you are using MS Windows in a Virtual Host enviroment, like
     [VM Fusion](http://www.vmware.com/ca/en/products/fusion), you will
     have to edit the file
-    `C:\Users\_userid_\BioBank_v3.10.3\BioBank\Biobank.ini`. Once you
+    `C:\Users\_userid_\BioBank_v3.10.4\BioBank\Biobank.ini`. Once you
     have opened the file in a text editor, remove the string
     `@user.home/` from the line containing `@user.home/biobank2`.
 
 The Biobank client application is now installed and ready to run.
 
 *You can open Windows Explorer and go to the
-`C:\Users\_userid_\Desktop\BioBank_v3.10.3\BioBank` folder and
+`C:\Users\_userid_\Desktop\BioBank_v3.10.4\BioBank` folder and
 double click on `BioBank.exe` to run the application.*
 
 **_If you are using MS Windows, and wish to install the client in the
@@ -80,12 +80,12 @@ you are running the 64 bit version of the operating system.
     archive). After unzipping, your *client directory* should have a
     `BioBank` sub directory.
 
-    *I.e. you will have a directory named `/opt/BioBank_v3.10.3/BioBank`.*
+    *I.e. you will have a directory named `/opt/BioBank_v3.10.4/BioBank`.*
 
 1.  Please download the client that matches your computer's operating
     system from here:
 
-    [Biobank v3.10.3](https://aicml-med.cs.ualberta.ca/CBSR/Biobank_v3.10.3/)
+    [Biobank v3.10.4](https://aicml-med.cs.ualberta.ca/CBSR/Biobank_v3.10.x/client_v3.10.4/)
 
 1.  You need to install a Java 6 runtime environment that corresponds
     to their operating system. Please see the following web page for
@@ -99,7 +99,7 @@ you are running the 64 bit version of the operating system.
 The Biobank client application is now installed and ready to run.
 
 *You can run the application by typing the following command into the
-command line: `/opt/BioBank_v3.10.3/BioBank/BioBank &`.*
+command line: `/opt/BioBank_v3.10.4/BioBank/BioBank &`.*
 
 
 ## Firewall Information
