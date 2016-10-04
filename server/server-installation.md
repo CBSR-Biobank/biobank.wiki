@@ -17,7 +17,7 @@ server.
 
 The most recent version can be downloaded from here:
 
-* [Biobank server v3.10.2 Ubuntu package](https://aicml-med.cs.ualberta.ca/CBSR/Biobank_v3.10.2/biobank-server-3.10.2.deb)
+* [Biobank server v3.10.3 Ubuntu package](https://aicml-med.cs.ualberta.ca/CBSR/Biobank_v3.10.x/server_v3.10.3/biobank-server-3.10.3.deb)
 
 ##Requirements
 

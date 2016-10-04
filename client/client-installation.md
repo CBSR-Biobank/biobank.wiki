@@ -1,6 +1,6 @@
 > [[Wiki|Home]] ▸ **Client Installation**
 
-The current version of the Biobank client is *3.10.3*.
+The current version of the Biobank client is *3.10.4*.
 
 Please follow these instructions to install the Biobank client
 software. These instructions apply for the following operating
@@ -73,7 +73,7 @@ you are running the 64 bit version of the operating system.
 1.  Create a directory to hold the contents of the client software.
     This directory is referred to as the **client directory** below.
 
-    *For example, this can be `/opt/BioBank_v3.10.3`.*
+    *For example, this can be `/opt/BioBank_v3.10.4`.*
 
 1.  Move the file downloaded in the previous step to your *client
     directory* and extract it (the client software file is a ZIP
