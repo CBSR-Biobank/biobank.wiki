@@ -82,8 +82,8 @@ building or developing software for Biobank.
 	su - jboss
 	cd /opt/jboss
 	git clone https://github.com/cbsrbiobank/biobank.git
-    mkdir biobank
 	cd biobank
+    git submodule init
 	git checkout TAG
 	git submodule update
 	```
