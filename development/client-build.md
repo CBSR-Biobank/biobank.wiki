@@ -9,7 +9,7 @@ software packages listed below. Ubuntu is recommended.
 ## Development Environment
 
 Ensure your computer has been set up to build clients by following
-these [instructions](development-3environment.md).
+these [instructions](development-environment.md).
 
 ## Client branding
 
