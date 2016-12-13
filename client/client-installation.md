@@ -88,7 +88,7 @@ you are running the 64 bit version of the operating system.
     [Biobank v3.10.4](https://aicml-med.cs.ualberta.ca/CBSR/Biobank_v3.10.x/client_v3.10.4/)
 
 1.  You need to install a Java 6 runtime environment that corresponds
-    to their operating system. Please see the following web page for
+    to your operating system. Please see the following web page for
     download instructions:
     [Java SE Runtime Environment 6 Downloads](http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html#jdk-6u45-oth-JPR).
 
