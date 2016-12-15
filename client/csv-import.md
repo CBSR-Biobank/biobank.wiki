@@ -11,7 +11,6 @@ contains multiple columns that specify the information to import.
 The following types of import are supported:
 
 * [[Patients|patient-csv]]
-* [[Shipments|shipment-csv]]
 * [[Specimens|specimen-csv]]
 * [[Collection event attributes|collection-event-attributes-csv]]
 
