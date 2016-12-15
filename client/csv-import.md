@@ -15,7 +15,7 @@ The following types of import are supported:
 * [[Specimens|specimen-csv]]
 * [[Collection event attributes|collection-event-attributes-csv]]
 
-The maximum number of rows allowed in each worksheet is 10,000.
+The maximum number of rows allowed in each CSV file is 10,000.
 
 The information in the CSV file is verified against the database
 before any of it is saved to the database. If errors are found the
