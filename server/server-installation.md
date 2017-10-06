@@ -137,19 +137,19 @@ be installed:
     values to configure your server. You will be asked for the
     following:
 
- 1. The host name for the MySQL server.
+    1. The host name for the MySQL server.
 
- 1. The name of the database to be used by the Biobank server on the
-    MySQL server. In the example given above the name of the database
-    was `biobank`.
+    1. The name of the database to be used by the Biobank server on
+       the MySQL server. In the example given above the name of the
+       database was `biobank`.
 
- 1. The user name the Biobank server should use to communicate with
-    the MySQL server.
+    1. The user name the Biobank server should use to communicate with
+       the MySQL server.
 
- 1. The password for the user name.
+    1. The password for the user name.
 
- 1. The password for the Jboss Web Console and JMX Console. They will
-    both use the same password.
+    1. The password for the Jboss Web Console and JMX Console. They
+       will both use the same password.
 
  1. If the database has not been initialized you will prompted to do
     so.
