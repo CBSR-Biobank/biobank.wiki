@@ -1,6 +1,6 @@
 > [[Wiki|Home]] ▸ **Server Installation**
 
-#Biobank server installation
+# Biobank server installation
 
 The server can be deployed on computers running Linux or MS Windows.
 However, up to now the server has only been tested and installed on
@@ -13,13 +13,13 @@ The Biobank server runs as an application under JBoss (version 4.0.5
 GA). Some precautions, listed below, should be taken when running the
 server.
 
-##Download
+## Download
 
 The most recent version can be downloaded from here:
 
 * [Biobank server v3.10.3 Ubuntu package](https://aicml-med.cs.ualberta.ca/CBSR/Biobank_v3.10.x/server_v3.10.3/biobank-server-3.10.3.deb)
 
-##Requirements
+## Requirements
 
 A minimum of 2 GB or RAM memory is required to run the server. Up to
 now the server has been installed on stand alone servers and also on
@@ -46,7 +46,7 @@ be installed:
     package is not requried.
 
 
-##Installation
+## Installation
 
 1.  Install Java by following the instructions on this page:
     [[Installing Java|java-install]].
