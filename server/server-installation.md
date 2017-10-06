@@ -151,8 +151,8 @@ be installed:
     1. The password for the Jboss Web Console and JMX Console. They
        will both use the same password.
 
- 1. If the database has not been initialized you will prompted to do
-    so.
+    1. If the database has not been initialized you will prompted to
+       do so.
 
 1.  Run the `/opt/jboss/chkconfig` script to test your configuration.
     The script runs a series of tests and outputs the results. Ensure
@@ -204,9 +204,8 @@ opening this URL in your browser:
 https://_IP_or_DN_/
 ```
 
-and selecting the appropriate link. The user name is **admin** and the
-password is what was entered into the `configure` script when it was
-run.
+and selecting the appropriate link. The user name is **bbadmin** and the
+password is **changeme**.
 
 ## Optional
 
