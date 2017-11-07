@@ -19,7 +19,7 @@ Application running under JBoss.
     following command on the command line:
 
     ```bash
-    sudo apt-get install libapache2-mod-jk
+    sudo apt-get install libapache2-mod-jk libapache2-mod-security2
     ```
 
     This wil also enable the module.
@@ -58,7 +58,7 @@ Application running under JBoss.
     Enable the `ssl` module on Apache:
 
     ```bash
-    a2enmod ssl
+    sudo a2enmod ssl
     ```
 
 1. *Set server name*: Edit the SSL configuration file:
@@ -93,28 +93,23 @@ For more SSL certificate info see
 Usa a TLS/SSL certificate from
 [Let’s Encrypt](https://letsencrypt.org/) for the Apache server.
 
-1. Download the Let's Encrypt client from its official repository.
+1. Add the repository:
 
     ```sh
-    sudo git clone https://github.com/letsencrypt/letsencrypt /opt/letsencrypt
+    sudo add-apt-repository ppa:certbot/certbot
+    sudo apt-get update
+    sudo apt-get install python-certbot-apache
     ```
 
 1. Set up the SSL certificate.
 
     ```sh
-    cd /opt/letsencrypt
-    ./letsencrypt-auto --apache -d biobank.cbsr.ualberta.ca
+    sudo certbot --apache -d biobank.cbsr.ualberta.ca
     ```
 
     Replace `biobank.cbsr.ualberta.ca` with your server's full DNS name.
 
-1.  Set up auto renewal
-
-    ```sh
-    ./letsencrypt-auto renew
-    ```
-
-    Now edit the crontab file:
+1.  Set up auto renewal. First, edit the crontab file:
 
     ```sh
     sudo crontab -e
@@ -123,10 +118,10 @@ Usa a TLS/SSL certificate from
     Add the following line to the end of the file:
 
     ```
-    30 2 * * 1 /opt/letsencrypt/letsencrypt-auto renew >> /var/log/le-renew.log
+    15 3 * * * /usr/bin/certbot renew --quiet
     ```
 
-    This will run a cron job every Monday at 2:30 AM and renew the
+    This will run a cron job every morning at 3:15 AM and renew the
     certificate if it has expired. A log of the command's excution is
     saved to `/var/log/le-renew.log`.
 
@@ -152,4 +147,4 @@ Sgh5jjQE3e+VGbPNOkMbMCsKbfJfFDdP4TVtbVHCReSFtXZiXn7G9ExC6aY37WsL
 ```
 
 For the server at `biobank.cbsr.ualberta.ca` this was added to the
-file `/etc/letsencrypt/live/biobank.cbsr.ualberta.ca/cert.pem`.
+file `/etc/letsencrypt/live/biobank.cbsr.ualberta.ca/fullchain.pem`.

@@ -8,21 +8,16 @@
 	sudo service mysql stop
 	```
 
-1. MySQL requires the following setting in `/etc/mysql/my.cnf`: In section `[mysqld]` the following
-   line should be added:
+1. MySQL requires the following setting in
+   `/etc/mysql/mysql.conf.d/mysqld.cnf`: In section `[mysqld_safe]` the
+   following line should be added:
 
     ```
     lower_case_table_names=1
 	sql_mode=NO_ENGINE_SUBSTITUTION
-    default-storage-engine=InnoDB
-    innodb_flush_log_at_trx_commit=1
-    innodb_buffer_pool_size=1024M
-    innodb_log_file_size=256M
-    innodb_log_buffer_size=16M
-    innodb_additional_mem_pool_size=8M
     ```
 
-1.  Remove the old server log files `/var/lib/mysql/b_logfile0` and `/var/lib/mysql/b_logfile1`.
+1.  Remove the old server log files `/var/lib/mysql/ib_logfile0` and `/var/lib/mysql/ib_logfile1`.
 
 1.  Start the mysql server:
 

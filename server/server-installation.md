@@ -4,10 +4,10 @@
 
 The server can be deployed on computers running Linux or MS Windows.
 However, up to now the server has only been tested and installed on
-computers running Linux. The Biobank server is distributed as an
-Ubuntu package or as a
-[tar archive](http://en.wikipedia.org/wiki/Tar_(computing)). It should
-be installed under a special user account for better security.
+computers running Linux (Ubuntu Server 16.04.3 LTS is recommended).
+The Biobank server is distributed as an Ubuntu package or as a [tar
+archive](http://en.wikipedia.org/wiki/Tar_(computing)). It should be
+installed under a special user account for better security.
 
 The Biobank server runs as an application under JBoss (version 4.0.5
 GA). Some precautions, listed below, should be taken when running the
@@ -33,17 +33,35 @@ be installed:
     distributions please refer to it's documentation. Please do not
     use OpenJDK as the application will not work correctly.
 
-1.  MySQL Server version 5.1 or later.
+1.  MySQL Server version 5.1 or later. Install it with the following command:
 
-1.  Perl.
+    ```sh
+    sudo apt-get install mysql-server
 
-1.  Zip.
+    ```
 
-1.  Unzip.
+1.  Perl. Install it with the following command:
 
-1.  OpenSSL - This is optional and is only required to create a
-    temporary certificate. If you have your own certificate then this
-    package is not requried.
+    ```sh
+    sudo apt-get install perl
+
+    ```
+
+1.  Zip and Unzip. Install them with the following command:
+
+    ```sh
+    sudo apt-get install zip unzip
+
+    ```
+
+1.  Apache - Apache is required to isolate the JBoss server from attacks.
+
+    Use the following command to install the required packages:
+
+    ```sh
+    sudo apt-get install apache2 libapache2-mod-jk libapache2-mod-security2
+
+    ```
 
 
 ## Installation
@@ -61,13 +79,22 @@ be installed:
     user. To do this, create a jboss user account:
 
     ```sh
+    sudo mkdir /opt/jboss
     sudo useradd --system -d /opt/jboss -s /bin/bash jboss
 	```
 
     Please use `/opt/jboss` as the home directory since the prebuilt
     package installs the files to this directory.
 
-1.  Install the Biobank server package:
+    You may wish to add the `jboss` user to the sudoers file:
+
+    ```sh
+    sudo usermod -aG sudo jboss
+	```
+
+1.  Download and install the Biobank server package:
+
+    It can be downloded from here: https://aicml-med.cs.ualberta.ca/CBSR/Biobank_v3.10.x/server_v3.10.3/
 
     ```sh
 	sudo dpkg -i biobank-server-<version>.deb
@@ -84,15 +111,15 @@ be installed:
     a service.
 
     ```sh
-	sudo mv jboss-init.sh /etc/init.d/jboss
-    sudo chown root:root /etc/init.d/jboss
-    sudo chmod a+rwx /etc/init.d/jboss
+	sudo mv jboss-standalone.service /etc/systemd/system/
+    sudo chown root:root /etc/systemd/system/jboss-standalone.service
+    sudo systemctl daemon-reload
 	```
 
-1.  Add the server to the init system:
+1.  Enable the service to start on system startup:
 
     ```sh
-    sudo update-rc.d jboss defaults
+    sudo systemctl enable jboss-standalone.service
     ```
 
 1.  Configure the MySQL server by following the instructions on this
@@ -114,12 +141,12 @@ be installed:
 
     ```sh
     CREATE DATABASE biobank;
-	CREATE USER 'XXXXX'@'localhost' IDENTIFIED BY 'ZZZZZ';
-    GRANT ALL PRIVILEGES ON biobank.* TO 'XXXXX'@'localhost' WITH GRANT OPTION;
+	CREATE USER 'biboank_user'@'localhost' IDENTIFIED BY 'biobank_pasword';
+    GRANT ALL PRIVILEGES ON biobank.* TO 'biobank_user'@'localhost' WITH GRANT OPTION;
 	```
 
-    `XXXXX` and `ZZZZZ` should be replaced with the username and password you would like to use in
-    your configuration.
+    `biobank_user` and `biobank_pasword` should be replaced with the
+    username and password you would like to use in your configuration.
 
 1.  Configure time zone information on the MySQL server:
 
@@ -168,7 +195,7 @@ be installed:
     First install the `iptables-persistent` Ubuntu package:
 
     ```sh
-    sudo /etc/init.d/jboss start
+    sudo apt-get install iptables-persistent
     ```
 
     Then open port 443:
@@ -182,7 +209,7 @@ be installed:
 Start the biobank server with the command:
 
 ```sh
-sudo /etc/init.d/jboss start
+sudo systemctl start jboss-standalone.service
 ```
 
 You can test that the server is running by opening the following URL
@@ -211,6 +238,57 @@ password is **changeme**.
 
 The installation of the following packages is optional, but makes the
 server more secure if it's open to the world.
+
+### Chkrootkit
+
+chkrootkit is a tool to locally check for signs of a rootkit. Type the
+following command to install chkrootkit
+
+```sh
+$ sudo apt-get install chkrootkit
+```
+
+To look for rootkits, enter:
+
+```sh
+$ sudo chkrootkit
+```
+
+### rkhunter
+
+rkhunter (Rootkit Hunter) is a Unix-based tool that scans for
+rootkits, backdoors and possible local exploits. rkhunter is a shell
+script which carries out various checks on the local system to try and
+detect known rootkits and malware. It also performs checks to see if
+commands have been modified, if the system startup files have been
+modified, and various checks on the network interfaces, including
+checks for listening applications. Type the following command to
+install rkhunter:
+
+```sh
+$ sudo apt-get install rkhunter
+```
+
+Apply any updates:
+
+```sh
+$ sudo rkhunter --update
+```
+
+The following command option tells rkhunter to perform various checks on the local system:
+
+```sh
+$ sudo rkhunter --check
+```
+
+### Lynis
+
+Lynis is a security auditing for UNIX derivatives like Linux, macOS,
+BSD, and others. It performs an in-depth security scan and runs on the
+system itself.
+
+See the installation instructions here: https://github.com/CISOfy/lynis
+
 
 ### fail2ban
 
