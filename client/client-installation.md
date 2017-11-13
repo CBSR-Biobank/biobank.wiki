@@ -17,8 +17,8 @@ Biobank client will not overwrite your current Java installation.
 
     [Microsoft Visual C++ 2010 SP1 Redistributable Package (x86)](http://www.microsoft.com/en-us/download/details.aspx?id=8328)
 
-    You only need to do this once. If you've alredy installed this
-    package, you can skip this step.
+You only need to do this once. If you've previously installed the
+    Biobank client the computer you can skip this step.
 
 1.  Create a folder where you want to store the Biobank client
     software. This folder is referred to as the **client folder**
