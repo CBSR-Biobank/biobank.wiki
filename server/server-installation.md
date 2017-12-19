@@ -17,7 +17,7 @@ server.
 
 The most recent version can be downloaded from here:
 
-* [Biobank server v3.10.5 Ubuntu package](https://aicml-med.cs.ualberta.ca/CBSR/Biobank_v3.10.x/server_v3.10.5/biobank-server-3.10.5.deb)
+* [Biobank server v3.10.5 Ubuntu package](https://biobank.cbsr.ualberta.ca/server/server_v3.10.5/biobank-server-3.10.5.deb)
 
 ## Requirements
 
@@ -94,7 +94,7 @@ be installed:
 
 1.  Download and install the Biobank server package:
 
-    It can be downloded from here: https://aicml-med.cs.ualberta.ca/CBSR/Biobank_v3.10.x/server_v3.10.5/
+    It can be downloded from here: https://biobank.cbsr.ualberta.ca/server/BioBank_v3.10.5/
 
     ```sh
 	sudo dpkg -i biobank-server-<version>.deb

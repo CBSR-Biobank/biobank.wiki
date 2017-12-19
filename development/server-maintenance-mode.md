@@ -77,7 +77,7 @@ text:*
 
 server-maintenance-mode-toggle:
     [input] Enter host name [localhost]
-aicml-med.cs.ualberta.ca
+biobank.cbsr.ualberta.ca
     [input] Enter host port [443]
 
     [input] Enter user name [testuser]
