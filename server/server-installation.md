@@ -94,7 +94,7 @@ be installed:
 
 1.  Download and install the Biobank server package:
 
-    It can be downloded from here: https://biobank.cbsr.ualberta.ca/server/BioBank-v3.10.5/
+    It can be downloded from here: https://biobank.cbsr.ualberta.ca/server/BioBank-3.10.5/
 
     ```sh
 	sudo dpkg -i biobank-server-<version>.deb
