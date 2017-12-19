@@ -17,7 +17,7 @@ server.
 
 The most recent version can be downloaded from here:
 
-* [Biobank server v3.10.5 Ubuntu package](https://biobank.cbsr.ualberta.ca/server/server_v3.10.5/biobank-server-3.10.5.deb)
+* [Biobank server v3.10.5 Ubuntu package](https://biobank.cbsr.ualberta.ca/server/BioBank_v3.10.5/biobank-server-3.10.5.deb)
 
 ## Requirements
 

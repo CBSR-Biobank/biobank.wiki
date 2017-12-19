@@ -85,7 +85,7 @@ you are running the 64 bit version of the operating system.
 1.  Please download the client that matches your computer's operating
     system from here:
 
-    [Biobank v3.10.5](https://biobank.cbsr.ualberta.ca/client/client_v3.10.5/)
+    [Biobank v3.10.5](https://biobank.cbsr.ualberta.ca/client/BioBank_v3.10.5/)
 
 1.  You need to install a Java 6 runtime environment that corresponds
     to your operating system. Please see the following web page for
