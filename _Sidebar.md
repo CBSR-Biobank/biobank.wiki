@@ -2,6 +2,7 @@
 * [[Feature Overview|feature-overview]]
 * Using the client
   * [[Client scanning decoding|client-scanning-and-decoding]]
+  * [[move specimens|move-specimens]]
   * [[CSV Import|csv-import]]
   * [[Client error logs|client-error-logs]]
 * Installation
