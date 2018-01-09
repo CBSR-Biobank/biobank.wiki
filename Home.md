@@ -40,31 +40,32 @@ provided by BioBank.
 
 1. Using the client.
 
-  1. [[Client scanning decoding|client-scanning-and-decoding]]: How to
-  use the client to decode microwell plate images that contain tubes
-  with 2D barcodes.
+    1. [[Client scanning decoding|client-scanning-and-decoding]]: How
+       to use the client to decode microwell plate images that contain
+       tubes with 2D barcodes.
 
-  1. [[Move specimens between patients|move-specimens]]: How to use
-  the client to move specimens between patients.
+    1. [[Move specimens between patients|move-specimens]]: How to use
+       the client to move specimens between patients.
 
-  1. [[CSV Import|csv-import]]: How to import data using [CSV
-  files](https://en.wikipedia.org/wiki/Comma-separated_values).
+    1. [[CSV Import|csv-import]]: How to import data using [CSV
+       files](https://en.wikipedia.org/wiki/Comma-separated_values).
 
-  1. [[Client error logs|client-error-logs]]: How to send the software
-  team the *client error logs* to help debug a software error.
+    1. [[Client error logs|client-error-logs]]: How to send the
+       software team the *client error logs* to help debug a software
+       error.
 
 1. Installation
 
-  1. [[Server installation|server-installation]]: Information for
-  installing the Biobank server.
+    1. [[Server installation|server-installation]]: Information for
+    installing the Biobank server.
 
-  1. [[Client Installation|client-installation]]: Information for
-  installing the Biobank client desktop application.
+    1. [[Client Installation|client-installation]]: Information for
+    installing the Biobank client desktop application.
 
 1. [[Development|development-environment]]
 
-  1. [[Building the client|client-build]]: Information for
-  building the client for different platforms.
+    1. [[Building the client|client-build]]: Information for
+    building the client for different platforms.
 
-  1. [[Server Maintenance Mode|server-maintenance-mode]]: Prevents
-  users from logging in to a server that is under maintenance.
+    1. [[Server Maintenance Mode|server-maintenance-mode]]: Prevents
+    users from logging in to a server that is under maintenance.
