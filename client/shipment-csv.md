@@ -4,7 +4,7 @@
 
 The columns required in this CSV file are:
 
-Column Number | Column Label       | Required/ Optional               | Format(s)                        | Description
+Column Number | Column Label       | Value required/ optional         | Format(s)                        | Description
 --------------|--------------------|----------------------------------|----------------------------------|------------
 1             | Received date      | Required                         | `YYYY-MM-DD HH:MM`               | The date and time the shipment was received at the receiving center.
 2             | Sending clinic     | Required                         | Text                             | The short name given to the clinic this shipment was sent from.<br>*This clinic must already exist in Biobank.*

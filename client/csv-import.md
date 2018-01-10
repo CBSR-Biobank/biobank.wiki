@@ -11,8 +11,9 @@ contains multiple columns that specify the information to import.
 The following types of import are supported:
 
 * [[Patients|patient-csv]]
-* [[Specimens|specimen-csv]]
 * [[Collection event attributes|collection-event-attributes-csv]]
+* [[Specimens|specimen-csv]]
+* [[Grandchild specimens|grandchild-specimen-csv]]
 
 The maximum number of data rows allowed in each CSV file is 1,000
 (*does not include the first row which contains the column headers*).

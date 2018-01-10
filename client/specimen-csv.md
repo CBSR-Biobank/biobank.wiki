@@ -4,7 +4,7 @@
 
 The columns required in this CSV file are:
 
-Column Number | Column Label                | Required/ Optional                                         | Format(s)                        | Description
+Column Number | Column Label                | Value required/ optional                                   | Format(s)                        | Description
 --------------|-----------------------------|------------------------------------------------------------|----------------------------------|------------
 1             | Inventory ID                | Required                                                   | Text - numbers, letters, or both | The inventory ID to assign this specimen.<br>*Must not exist in Biobank, must be unique in the worksheet. The maximum length is `100`.*
 2             | Parent inventory ID         | Optional                                                   | Text - numbers, letters, or both | The inventory ID for its parent specimen.<br>*Must already exist in Biobank, or in worksheet. The maximum length is `100`.*
