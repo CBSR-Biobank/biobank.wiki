@@ -13,4 +13,4 @@ Column Number | Column Label    | Required/ Optional  | Format(s)               
 
 ## Template file
 
-Here is a link to download a template CSV file: [[template|Biobank_patient_import_template.csv]]
+Here is a link to download a template CSV file: [template](files/Biobank_patient_import_template.csv)
