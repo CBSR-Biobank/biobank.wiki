@@ -24,6 +24,10 @@ Column Number | Column Label                | Required/ Optional                
 16            | Specimen position in pallet | Optional (Required if columns 13, 14, or 15 are specified) | Text                             | Must adhere to pallet’s child labeling scheme.<br>*The position string where this specimen is stored in.<br>Should not include the pallet label.<br>Must be a valid position on the pallet. Also, see Notes below.*
 17            | Comment                     | Optional                                                   | Text                             | The comment to apply to this specimen.<br>*There is no size limit.*
 
+## Template file
+
+Here is a link to download a template CSV file: [[template|Biobank_specimen_import_template.csv]]
+
 ## Notes
 
 For source specimens:
