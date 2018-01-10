@@ -22,3 +22,7 @@ The **Attribute value** depends on the **type** of the attribute being saved
    a valid selection.
 1. For type *Select Multiple*: the value can contain the text of
    multiple valid selections delimited with a semicolon.
+
+## Template file
+
+Here is a link to download a template CSV file: [[template|biobank_collection_event_attributes_import_template.csv]]
