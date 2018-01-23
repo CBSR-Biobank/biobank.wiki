@@ -14,6 +14,7 @@ The following types of import are supported:
 * [[Collection event attributes|collection-event-attributes-csv]]
 * [[Specimens|specimen-csv]]
 * [[Grandchild specimens|grandchild-specimen-csv]]
+* [[Assign specimen positions|assign-positions-csv]]
 
 The maximum number of data rows allowed in each CSV file is 1,000
 (*does not include the first row which contains the column headers*).
