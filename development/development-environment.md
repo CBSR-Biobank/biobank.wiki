@@ -161,19 +161,19 @@ You may run into the following problems / issues:
 
 * Eclipse does not have the Java 1.6 JRE.
 
-    From the main menu select: `Window -> Preferences`. Then from the
-    left pane in the dialog box select: `Java -> Installed JREs`. Press
-    the `Add` button and add the path to your Java 1.6 JDK.
+    1. From the main menu select: `Window -> Preferences`.
+    1. From the left pane in the dialog box select: `Java -> Installed JREs`.
+    1. Press the `Add` button and add the path to your Java 1.6 JDK.
 
 * Errors due to workspace compliance.
 
-    From the main menu select: `Window -> Preferences`. Then from the
-    left pane in the dialog box select: Java -> Compiler. Look for
-    `Compiler compliance level` and select 1.6.
+    1. From the main menu select: `Window -> Preferences`.
+    1. From the left pane in the dialog box select: Java -> Compiler.
+    1. Look for `Compiler compliance level` and select 1.6.
 
 ## Running tests
 
-1. To run the tests wihin Eclipse:
+1. To run the tests within Eclipse:
 
     1. Open the `AllTestsSuite.java` file by pressing `Ctrl-Shift T` (open type).
 
