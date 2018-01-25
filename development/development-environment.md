@@ -10,7 +10,7 @@ building or developing software for Biobank.
 1.  Using the Ubuntu package manager install the required packages.
 
     ```bash
-	sudo apt-get install ant git-core zip unzip
+	sudo apt-get install ant git-core gettext zip unzip
 	```
 
 1.  Follow these [[instructions|java-install]] to install the Java
@@ -95,13 +95,93 @@ building or developing software for Biobank.
 	git tag
 	```
 
-You can now open Eclipse with the workspace pointing at the
-`eclipse_ws` directory. From the command line you can use the
-following command:
+## Eclipse setup
 
-```bash
-<path_to_eclipse>/eclipse -data /opt/jboss/biobank/eclipse_ws &
-```
+1. Configure your database seeings.
 
-From Eclipse, import the projects into the workspace:
-`File -> Import -> General -> Existing Projects into Workspace`.
+    ```bash
+    ant init
+	```
+
+    Now edit the file named `db.properties` at the project's root
+    directory and fill in with your settings.
+
+1. Download the project dependencies.
+
+    At the project's root directory use the following command:
+
+    ```bash
+	ant deploy-eclipse
+	```
+
+    All the required libraries are copied to the Eclipse projects.
+
+1. Open Eclipse with the workspace pointing at the `eclipse_ws`
+    directory. From the command line you can use the following
+    command:
+
+    ```bash
+    <path_to_eclipse>/eclipse -data /opt/jboss/biobank/eclipse_ws &
+    ```
+
+1. From Eclipse, import the projects into the workspace: `File ->
+   Import -> General -> Existing Projects into Workspace`.
+
+1. From the `Package Explorer` pane and expand the `biobank2` project,
+   and double click the `plugin.xml` file under it. On the right hand
+   side of the form that pops up click on the `Launch and Eclipse
+   application` link under the `Testing` heading.
+
+1. From the main menu select `Run -> Debug configurations` and then
+   select the `Arguments` tab on the right hand side of the dialog
+   box. Add `--debug` to `Program arguments`.
+   Then select the `Plug-ins` tab and do the following:
+
+    1. Press the `Deselect All` button.
+    1. Select `features selected below`.
+    1. Select `biobank2.feature.core` and `biobank2.feature.platform`.
+    1. Press the `Select required` button.
+
+    Now press the `Debug` button to launch the Biobank client in Debug
+    mode.
+
+1. Optional: remove needless warnings about **Non-extenalize strings (NON-NLS)**.
+
+    For project **biobank2.tests** and **biobank2.tools** do the
+    following:
+
+     1. right click on the project in the `Package Explorer` pane and select `Properties`.
+     2. From the left pane in the dialog box select: ``Java Compiler -> Errors/Warnings``.
+     3. Click `Enable project specific settings` to turn this setting on.
+     4. Set `Non-extenalize strings (missing/unused $NON-NLS$ tag)` to `Ignore`.
+     5. Click the `Apply`, followed by the `Yes` button on the dialog box that pops up.
+     6. Press the `OK` button.
+
+You may run into the following problems / issues:
+
+* Eclipse does not have the Java 1.6 JRE.
+
+    From the main menu select: `Window -> Preferences`. Then from the
+    left pane in the dialog box select: `Java -> Installed JREs`. Press
+    the `Add` button and add the path to your Java 1.6 JDK.
+
+* Errors due to workspace compliance.
+
+    From the main menu select: `Window -> Preferences`. Then from the
+    left pane in the dialog box select: Java -> Compiler. Look for
+    `Compiler compliance level` and select 1.6.
+
+## Running tests
+
+1. To run the tests wihin Eclipse:
+
+    1. Open the `AllTestsSuite.java` file by pressing `Ctrl-Shift T` (open type).
+
+    1. Right click on the class name, `AllTestSUite`, and select `Run
+       As -> JUnit Test` from the context menu that opens up.
+
+1. To run the tests from the command line use the following command:
+
+    ```bash
+	ant test
+	```
