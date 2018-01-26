@@ -171,7 +171,28 @@ You may run into the following problems / issues:
     1. From the left pane in the dialog box select: Java -> Compiler.
     1. Look for `Compiler compliance level` and select 1.6.
 
+
+## Creating an empty database
+
+1. Ensure the database seetings in `db.properties` (at the project root) are valid.
+1. Initialize the database: `ant dbcreate`
+1. Initialize the database migration tables:
+
+    ```
+    ant flyway-init -Dflyway.initialVersion=1.6 -Dflyway.initialDescription="biobank v3100"
+    ```
+
+    This command initialize the database to the Biobank version 3.10.0 schema.
+
+1. Optional: save a dump of the empty database to a file for later use,
+
+    ```
+    mysqldump --login-path=local biobank | gzip > biobank_empty.sql.gz
+    ```
+
 ## Running tests
+
+1. Before running tests, the database must be emptied: see [Creating an empty database](#creating-an-empty-database).
 
 1. To run the tests within Eclipse:
 
@@ -180,8 +201,41 @@ You may run into the following problems / issues:
     1. Right click on the class name, `AllTestSUite`, and select `Run
        As -> JUnit Test` from the context menu that opens up.
 
-1. To run the tests from the command line use the following command:
+1. To run the tests from the command line use the following command at
+   the project's root directory:
 
     ```bash
 	ant test
 	```
+
+## Test configuration
+
+This configuration allows for testing and demos. The following are created:
+
+  * One clinic, named `Clinic1` with one contact.
+
+  * The following studies: `Study1` and `Study2`. Both assigned the
+    contact from `Clinic1`.
+
+  * Multiple patients are created which have one collection event and one
+    source specimen.
+
+  - Two sites: `Site1` and `Site2`.
+
+To create this confuration, follow these steps:
+
+1. The database must be emptied: see [Creating an empty database](#creating-an-empty-database).
+1. Create the confiruation with this command:
+
+    ```bash
+	ant test-config-create
+	```
+
+1. Optional: a configuration that can link grandchild specimens can be
+   created with the following command:
+
+    ```bash
+	ant -Dgrandchild=true test-config-create
+	```
+
+    Grandchild specimens have two parents: the aliquot they came from and the source specimen.
