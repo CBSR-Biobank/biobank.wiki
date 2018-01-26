@@ -97,7 +97,7 @@ building or developing software for Biobank.
 
 ## Eclipse setup
 
-1. Configure your database seeings.
+1. Configure your database settings.
 
     ```bash
     ant init
@@ -174,7 +174,8 @@ You may run into the following problems / issues:
 
 ## Creating an empty database
 
-1. Ensure the database seetings in `db.properties` (at the project root) are valid.
+1. Ensure the database seetings in `db.properties` (*at the project
+   root*) are valid.
 1. Initialize the database: `ant dbcreate`
 1. Initialize the database migration tables:
 
@@ -192,11 +193,13 @@ You may run into the following problems / issues:
 
 ## Running tests
 
-1. Before running tests, the database must be emptied: see [Creating an empty database](#creating-an-empty-database).
+1. Before running tests, the database must be emptied: see [Creating
+   an empty database](#creating-an-empty-database).
 
 1. To run the tests within Eclipse:
 
-    1. Open the `AllTestsSuite.java` file by pressing `Ctrl-Shift T` (open type).
+    1. Open the `AllTestsSuite.java` file by pressing `Ctrl-Shift T`
+       (*open type*).
 
     1. Right click on the class name, `AllTestSUite`, and select `Run
        As -> JUnit Test` from the context menu that opens up.
@@ -207,6 +210,8 @@ You may run into the following problems / issues:
     ```bash
 	ant test
 	```
+
+    The report is written to `<project_root>/testing/html/junit-noframes.html`.
 
 ## Test configuration
 
