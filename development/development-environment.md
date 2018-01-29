@@ -235,8 +235,14 @@ This configuration allows for testing and demos. The following are created:
 
 To create this confuration, follow these steps:
 
-1. The database must be emptied and created with user `testuser`: see
-   [Creating an empty database](#creating-an-empty-database).
+1. The database must be emptied: see [Creating an empty
+   database](#creating-an-empty-database).
+
+1. Add the test user to the database (if `testuser` does not yet exist):
+
+    ```bash
+    ant -Ddebug=true dbcreate-add-testuser
+	```
 
 1. Create the confiruation with this command:
 
