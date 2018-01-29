@@ -19,3 +19,7 @@ To specify a specimen position, use one of the following options:
 * only fill in columns 3 and 6,
 * only fill in columns 4, 5, and 6,
 * fill in columns 3, 4, 5, and 6 *(not recommended since it is redundant)*
+
+## Template file
+
+Here is a link to download a template CSV file: [template](files/Biobank_specimen_positions_template.csv)
