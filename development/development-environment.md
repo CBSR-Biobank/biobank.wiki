@@ -176,7 +176,13 @@ You may run into the following problems / issues:
 
 1. Ensure the database seetings in `db.properties` (*at the project
    root*) are valid.
-1. Initialize the database: `ant dbcreate`
+
+1. Initialize the database: `ant dbcreate`.
+
+    Alternatively, to create the database with a user that can log in,
+    use the command `ant -Ddebug=true dbcreate`. This creates the user
+    with user name `testuser` and password `test`.
+
 1. Initialize the database migration tables:
 
     ```
@@ -229,7 +235,9 @@ This configuration allows for testing and demos. The following are created:
 
 To create this confuration, follow these steps:
 
-1. The database must be emptied: see [Creating an empty database](#creating-an-empty-database).
+1. The database must be emptied and created with user `testuser`: see
+   [Creating an empty database](#creating-an-empty-database).
+
 1. Create the confiruation with this command:
 
     ```bash
