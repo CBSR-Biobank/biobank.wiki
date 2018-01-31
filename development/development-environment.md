@@ -1,3 +1,4 @@
+
 > [[Wiki|Home]] ▸ **Development Environment**
 
 # Biobank development environment
@@ -199,25 +200,38 @@ You may run into the following problems / issues:
 
 ## Running tests
 
-1. Before running tests, the database must be emptied: see [Creating
-   an empty database](#creating-an-empty-database).
+Before running tests, the database must be emptied: see [Creating an
+   empty database](#creating-an-empty-database).
 
-1. To run the tests within Eclipse:
+### In Eclipse
 
-    1. Open the `AllTestsSuite.java` file by pressing `Ctrl-Shift T`
-       (*open type*).
+To run the tests suite in Eclipse:
 
-    1. Right click on the class name, `AllTestSUite`, and select `Run
-       As -> JUnit Test` from the context menu that opens up.
+1. Open the `AllTestsSuite.java` file by pressing `Ctrl-Shift T`
+   (*open type*).
 
-1. To run the tests from the command line use the following command at
-   the project's root directory:
+1. Right click on the class name, `AllTestSUite`, and select `Run As
+   -> JUnit Test` from the context menu that opens up.
+
+### Command Line
+
+* To run the tests from the command line use the following command at
+  the project's root directory:
 
     ```bash
 	ant test
 	```
 
     The report is written to `<project_root>/testing/html/junit-noframes.html`.
+
+* To run the tests, with code coverage, from the command line use the
+  following command at the project's root directory:
+
+    ```bash
+	ant test-emma
+	```
+
+    The report is written to `<project_root>/coverage/index.html`.
 
 ## Test configuration
 
