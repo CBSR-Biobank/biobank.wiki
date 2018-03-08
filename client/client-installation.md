@@ -15,7 +15,8 @@ Biobank client will not overwrite your current Java installation.
 
 1.  Download and install this file:
 
-    [Microsoft Visual C++ 2010 SP1 Redistributable Package (x86)](http://www.microsoft.com/en-us/download/details.aspx?id=8328)
+    [Microsoft Visual C++ 2010 SP1 Redistributable Package
+    (x86)](http://www.microsoft.com/en-us/download/details.aspx?id=8328)
 
     You only need to do this once. If you've previously installed the
     Biobank client the computer you can skip this step.
@@ -32,7 +33,13 @@ Biobank client will not overwrite your current Java installation.
 
 1.  Download the client from here:
 
-    [Biobank v3.10.5 MS Windows Client](https://biobank.cbsr.ualberta.ca/client/BioBank-3.10.5/BioBank-3.10.5-win32.win32.x86_with_jre.zip)
+    [Biobank v3.10.5 MS Windows
+    Client](https://biobank.cbsr.ualberta.ca/client/BioBank-3.10.5/BioBank-3.10.5-win32.win32.x86_with_jre.zip)
+
+    **NOTE**: Starting March 12, 2018, LTRI users should download this version of the client:
+
+    [Biobank v3.11.0 MS Windows
+    Client](https://biobank.cbsr.ualberta.ca/client/BioBank-3.11.0/BioBank-3.11.0-win32.win32.x86_with_jre.zip)
 
 1.  Using *Windows Explorer*, navigate to the folder where the file was
     downloaded to, right click on the file, and select **Extract
