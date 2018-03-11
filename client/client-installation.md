@@ -38,8 +38,8 @@ Biobank client will not overwrite your current Java installation.
 
     **NOTE**: Starting March 12, 2018, LTRI users should download this version of the client:
 
-    [Biobank v3.11.0 MS Windows
-    Client](https://biobank.cbsr.ualberta.ca/client/BioBank_v3.11.0/BioBank-3.11.0-win32.win32.x86_with_jre.zip)
+    [Biobank v3.11.1 MS Windows
+    Client](https://biobank.cbsr.ualberta.ca/client/BioBank_v3.11.1/BioBank-3.11.1-win32.win32.x86_with_jre.zip)
 
 1.  Using *Windows Explorer*, navigate to the folder where the file was
     downloaded to, right click on the file, and select **Extract
