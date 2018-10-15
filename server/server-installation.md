@@ -72,7 +72,7 @@ be installed:
 1.  Install the required packages:
 
     ```sh
-	sudo apt-get install perl libterm-readkey-perl zip unzip openssl
+	sudo apt-get install perl libterm-readkey-perl zip unzip openssl gettext
 	```
 
 1.  For security reasons, it is better to run JBoss as a non root
@@ -141,7 +141,7 @@ be installed:
 
     ```sh
     CREATE DATABASE biobank;
-	CREATE USER 'biboank_user'@'localhost' IDENTIFIED BY 'biobank_pasword';
+	CREATE USER 'biobank_user'@'localhost' IDENTIFIED BY 'biobank_pasword';
     GRANT ALL PRIVILEGES ON biobank.* TO 'biobank_user'@'localhost' WITH GRANT OPTION;
 	```
 
@@ -203,7 +203,10 @@ be installed:
     ```sh
     sudo iptables -I INPUT 1 -p tcp --dport 443 -j ACCEPT
     sudo iptables-save > /etc/iptables/rules.v4
-    sudo service iptables-persistent start
+    sudo service netfilter-persistent start
+
+    #Add to startup
+    sudo invoke-rc.d netfilter-persistent save
     ```
 
 Start the biobank server with the command:

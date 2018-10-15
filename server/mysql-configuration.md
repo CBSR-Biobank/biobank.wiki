@@ -9,7 +9,7 @@
 	```
 
 1. MySQL requires the following setting in
-   `/etc/mysql/mysql.conf.d/mysqld.cnf`: In section `[mysqld_safe]` the
+   `/etc/mysql/mysql.conf.d/mysqld.cnf`: In section `[mysqld]` the
    following line should be added:
 
     ```
