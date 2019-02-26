@@ -3,7 +3,7 @@
 ## Temporary SSL Certificate
 
 If you want to use a temporary certificate for testing, run the
-`/opt/jboss/keystore-gen` script. You will be prompted for a value for
+`/opt/tomcat/keystore-gen` script. You will be prompted for a value for
 subject alternative names. By default a value like `IP=x,DNS=y` is
 used, and y is often `localhost`. The `DNS=y` value is used for
 hostname verification, and you should only enter a value here if you

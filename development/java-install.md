@@ -10,7 +10,7 @@ installed on Linux.
     the latest):
 
     ```
-    http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html#jdk-6u45-oth-JPR
+    https://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase7-521261.html
 	```
 
     _Note: Select the appropriate package for your architecture: x86
@@ -19,16 +19,10 @@ installed on Linux.
     _You will need to sign up for *My Oracle Support* to download this
      file._
 
-1.  In a shell, make the file executable:
-
-    ```sh
-    chmod +x /path/to/file/jdk-6u45-linux-*.bin
-	```
-
 1.  Run Oracle Java JDK binary:
 
     ```sh
-    /path/to/binary/jdk-6u45-linux-*.bin
+    tar xvf jdk-7u80-linux-x64.tar.gz
 	```
 
     There will be a newly created folder on the same path with the
@@ -40,17 +34,17 @@ installed on Linux.
     ```sh
     sudo mkdir -p /usr/lib/jvm
     cd /path/to/binary/
-    sudo mv /path/to/binary/jdk1.6.0_45 /path/to/binary/java-6-oracle
-    sudo mv /path/to/binary/java-6-oracle /usr/lib/jvm/
+    sudo mv /path/to/binary/jdk1.7.0_80 /path/to/binary/java-7-oracle
+    sudo mv /path/to/binary/java-7-oracle /usr/lib/jvm/
 	```
 
 1.  Add the new version of java, javac and javaws as an system
     alternative and give it priority 1
 
     ```sh
-    sudo update-alternatives --install "/usr/bin/java" "java" "/usr/lib/jvm/java-6-oracle/bin/java" 1
-    sudo update-alternatives --install "/usr/bin/javac" "javac" "/usr/lib/jvm/java-6-oracle/bin/javac" 1
-    sudo update-alternatives --install "/usr/bin/javaws" "javaws" "/usr/lib/jvm/java-6-oracle/bin/javaws" 1
+    sudo update-alternatives --install "/usr/bin/java" "java" "/usr/lib/jvm/java-7-oracle/bin/java" 1
+    sudo update-alternatives --install "/usr/bin/javac" "javac" "/usr/lib/jvm/java-7-oracle/bin/javac" 1
+    sudo update-alternatives --install "/usr/bin/javaws" "javaws" "/usr/lib/jvm/java-7-oracle/bin/javaws" 1
 	```
 
 1.  Select the new alternatives to be used
@@ -65,15 +59,15 @@ installed on Linux.
     should return:
 
     ```sh
-    java version "1.6.0_45"
-    Java(TM) SE Runtime Environment (build 1.6.0_45-b12)
+    java version "1.7.0_80"
+    Java(TM) SE Runtime Environment (build 1.7.0_80-b12)
     Java HotSpot(TM) Client VM (build 20.5-b03, mixed mode, sharing)
 	```
 
     and the javac -version command should return
 
     ```sh
-    javac 1.6.0_45
+    javac 1.7.0_80
 	```
 
 1.  Update system paths. Open /etc/profile with you favorite text
@@ -86,7 +80,7 @@ installed on Linux.
     Navigate to the end of the file and add these contents:
 
     ```sh
-    JAVA_HOME=/usr/lib/jvm/java-6-oracle
+    JAVA_HOME=/usr/lib/jvm/java-7-oracle
     PATH=$PATH:$HOME/bin:$JAVA_HOME/bin
     export JAVA_HOME
     export JAVA_BIN

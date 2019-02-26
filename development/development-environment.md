@@ -17,20 +17,12 @@ building or developing software for Biobank.
 1.  Follow these [[instructions|java-install]] to install the Java
     Standard Edition 6 Development Kit.
 
-1.  Download **JBoss 4.0.5** from
-    [http://www.jboss.org/jbossas/downloads/](http://www.jboss.org/jbossas/downloads/).
+1.  Download **Tomcat 8.5.30** from
+    [https://tomcat.apache.org/download-80.cgi](https://tomcat.apache.org/download-80.cgi).
 
-    For security reasons, it is better to run JBoss as a non root user
+    For security reasons, it is better to run Tomcat as a non root user
     and take other precautions given here:
-    [JBoss](jboss_configuration.md). To do this, using a **root**
-    account, create a jboss user account:
-
-    ```bash
-    useradd --system -d /opt/jboss -s /bin/bash jboss
-	````
-
-    and unzip the downloaded file to the jboss acount home directory
-    (JBoss will then be in `/opt/jboss/jboss-4.0.5.GA`).
+    [Tomcat](server-installation.md).
 
 1.  Download **Eclipse for RCP and RAP Developers** from this
     [page](http://www.eclipse.org/downloads/packages/release/indigo/sr2).
@@ -67,21 +59,25 @@ building or developing software for Biobank.
     of Eclipse being used.
 
 1.  Create a bash profile file to define enviroment variables. Create
-    the file `/opt/jboss/.bash_profile` and add the following lines:
+    the file `/opt/tomcat/.bash_profile` and add the following lines:
 
     ```
-	export JBOSS_HOME=/opt/jboss/jboss-4.0.5.GA
+    export CATALINA_HOME=/opt/tomcat/apache-tomcat-8.5.30
+    export JAVA_HOME=/usr/lib/jvm/java-7-oracle/jre
+    export JAVA_TOOL_OPTIONS=-Dhttps.protocols=TLSv1.2
     export ECLIPSE_HOME=/opt/eclipse/eclipse
 	```
 
 1.  Retrieve the Biobank source code from the GitHub repository to
     your **Biobank Source Code Home** directory. It is recommended to
-    use `/opt/jboss/biobank`. Use the following commands starting with
-    a shell logged into the root account.
+    use `/opt/tomcat/build/biobank`. Use the following commands
+    starting with a shell logged into the root account.
 
     ```bash
-	su - jboss
-	cd /opt/jboss
+	su - tomcat
+	cd /opt/tomcat
+    mkdir build
+    cd build
 	git clone https://github.com/cbsrbiobank/biobank.git
 	cd biobank
     git submodule init
@@ -122,7 +118,7 @@ building or developing software for Biobank.
     command:
 
     ```bash
-    <path_to_eclipse>/eclipse -data /opt/jboss/biobank/eclipse_ws &
+    <path_to_eclipse>/eclipse -data /opt/tomcat/build/biobank/eclipse_ws &
     ```
 
 1. From Eclipse, import the projects into the workspace: `File ->

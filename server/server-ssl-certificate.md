@@ -65,8 +65,8 @@ Use these instructions to create a keystore file and import an SSL certificate i
 
     When imported successfully, the message `certificate reply imported` is displayed.
 
-1.  Copy `biobank.keystore` to the JBoss server.
+1.  Copy `biobank.keystore` to the Tomcat server.
 
     ```sh
-    cp biobank.keystore /opt/jboss/jboss-4.0.5.GA/server/default/conf/biobank.keystore
+    cp biobank.keystore /opt/tomcat/apache-tomcat-8.5.30/conf
     ```

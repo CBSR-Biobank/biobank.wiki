@@ -9,15 +9,9 @@ The Biobank server is distributed as an Ubuntu package or as a [tar
 archive](http://en.wikipedia.org/wiki/Tar_(computing)). It should be
 installed under a special user account for better security.
 
-The Biobank server runs as an application under JBoss (version 4.0.5
-GA). Some precautions, listed below, should be taken when running the
-server.
-
-## Download
-
-The most recent version can be downloaded from here:
-
-* [Biobank server v3.10.5 Ubuntu package](https://biobank.cbsr.ualberta.ca/server/BioBank-3.10.5/biobank-server-3.10.5.deb)
+For Biobank version 3.12.0, the application runs under Tomcat version
+8.5.30. Some precautions, listed below, should be taken when running
+the server.
 
 ## Requirements
 
@@ -33,35 +27,15 @@ be installed:
     distributions please refer to it's documentation. Please do not
     use OpenJDK as the application will not work correctly.
 
-1.  MySQL Server version 5.1 or later. Install it with the following command:
+1.  Install the required packages with the following command:
 
     ```sh
-    sudo apt-get install mysql-server
+    sudo apt-get install mysql-server apache2 libapache2-mod-jk libapache2-mod-security2 \
+                         perl zip unzip libterm-readkey-perl openssl gettext
 
     ```
 
-1.  Perl. Install it with the following command:
-
-    ```sh
-    sudo apt-get install perl
-
-    ```
-
-1.  Zip and Unzip. Install them with the following command:
-
-    ```sh
-    sudo apt-get install zip unzip
-
-    ```
-
-1.  Apache - Apache is required to isolate the JBoss server from attacks.
-
-    Use the following command to install the required packages:
-
-    ```sh
-    sudo apt-get install apache2 libapache2-mod-jk libapache2-mod-security2
-
-    ```
+    Apache - Apache is required to isolate the Tomcat server from attacks.
 
 
 ## Installation
@@ -69,27 +43,21 @@ be installed:
 1.  Install Java by following the instructions on this page:
     [[Installing Java|java-install]].
 
-1.  Install the required packages:
+1.  For security reasons, it is better to run Tomcat as a non root
+    user. To do this, create a tomcat user account:
 
     ```sh
-	sudo apt-get install perl libterm-readkey-perl zip unzip openssl gettext
+    sudo mkdir /opt/tomcat
+    sudo useradd --system -d /opt/tomcat -s /bin/bash tomcat
 	```
 
-1.  For security reasons, it is better to run JBoss as a non root
-    user. To do this, create a jboss user account:
-
-    ```sh
-    sudo mkdir /opt/jboss
-    sudo useradd --system -d /opt/jboss -s /bin/bash jboss
-	```
-
-    Please use `/opt/jboss` as the home directory since the prebuilt
+    Please use `/opt/tomcat` as the home directory since the prebuilt
     package installs the files to this directory.
 
-    You may wish to add the `jboss` user to the sudoers file:
+    You may wish to add the `tomcat` user to the sudoers file:
 
     ```sh
-    sudo usermod -aG sudo jboss
+    sudo usermod -aG sudo tomcat
 	```
 
 1.  Download and install the Biobank server package:
@@ -102,24 +70,24 @@ be installed:
 
     where `<version>` matches the version of the file you downloaded.
 
-    After the command completes your `/opt/jboss` directory will be
+    After the command completes your `/opt/tomcat` directory will be
     populated with new files. Some of these files are scripts that
     need to be run to configure the server for your installation. More
     details are given below.
 
-1.  Move the JBoss startup script so that the server can be started as
+1.  Move the Tomcat startup script so that the server can be started as
     a service.
 
     ```sh
-	sudo mv jboss-standalone.service /etc/systemd/system/
-    sudo chown root:root /etc/systemd/system/jboss-standalone.service
+	sudo mv tomcat.service /etc/systemd/system/
+    sudo chown root:root /etc/systemd/system/tomcat.service
     sudo systemctl daemon-reload
 	```
 
 1.  Enable the service to start on system startup:
 
     ```sh
-    sudo systemctl enable jboss-standalone.service
+    sudo systemctl enable tomcat.service
     ```
 
 1.  Configure the MySQL server by following the instructions on this
@@ -160,7 +128,7 @@ be installed:
     certificate for testing see here:
     [[Temporary SSL Certificate|server-ssl-temporary]].
 
-1.  Run the `/opt/jboss/configure` and you will be prompted with
+1.  Run the `/opt/tomcat/configure` and you will be prompted with
     values to configure your server. You will be asked for the
     following:
 
@@ -175,19 +143,19 @@ be installed:
 
     1. The password for the user name.
 
-    1. The password for the Jboss Web Console and JMX Console. They
+    1. The password for the Tomcat Web Console and JMX Console. They
        will both use the same password.
 
     1. If the database has not been initialized you will prompted to
        do so.
 
-1.  Run the `/opt/jboss/chkconfig` script to test your configuration.
+1.  Run the `/opt/tomcat/chkconfig` script to test your configuration.
     The script runs a series of tests and outputs the results. Ensure
     all the tests pass. Once all the tests pass you can start the
     server.
 
-1.  Install and configure the Apache Web Server to front JBoss using
-    [these instructions](apache-fronting-jboss).
+1.  Install and configure the Apache Web Server to front Tomcat using
+    [these instructions](apache-fronting-tomcat).
 
 1.  Use [iptables](https://en.wikipedia.org/wiki/Iptables) to limit
     the ports open to the world.
@@ -212,30 +180,8 @@ be installed:
 Start the biobank server with the command:
 
 ```sh
-sudo systemctl start jboss-standalone.service
+sudo systemctl start tomcat.service
 ```
-
-You can test that the server is running by opening the following URL
-in your browser:
-
-```sh
-https://_IP_or_DN_/biobank
-```
-
-Where `_IP_or_DN_` is the IP address or domain name for your server.
-You should see a web page similar to the one shown below:
-
-[[/images/biobank_server_web_page.jpg|alt=Biobank Server Web Page]]
-
-You can log into the **JMX Console** and **JBoss Web Console** by
-opening this URL in your browser:
-
-```sh
-https://_IP_or_DN_/
-```
-
-and selecting the appropriate link. The user name is **bbadmin** and the
-password is **changeme**.
 
 ## Optional
 

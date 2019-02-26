@@ -168,18 +168,18 @@ software must be installed:
     <td>Operating System</th>
   </tr>
   <tr>
-    <td>JBoss</th>
-    <td>4.0.5</th>
+    <td>Tomcat</th>
+    <td>8.5.30</th>
     <td>Application Server</th>
   </tr>
   <tr>
     <td>JDK</th>
-    <td>1.6</th>
+    <td>1.7</th>
     <td>Java</th>
   </tr>
   <tr>
     <td>MySQL</th>
-    <td>5.1</th>
+    <td>5.7</th>
     <td>Database Server</th>
   </tr>
 <table>

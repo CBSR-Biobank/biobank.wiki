@@ -1,9 +1,9 @@
-> [[Wiki|Home]] ▸ [[Server Installation|server-installation]] ▸ [[Apache fonting Jboss|apache-fronting-jboss]]▸ **Certificate**
+> [[Wiki|Home]] ▸ [[Server Installation|server-installation]] ▸ [[Apache fonting Tomcat|apache-fronting-tomcat]]▸ **Certificate**
 
 # Self Signed Certificate
 
 These instructions show how to create a self signed certificate for
-the Apache web server fronting the Biobank JBoss server. The
+the Apache web server fronting the Biobank Tomcat server. The
 certificate will allow the Biobank client to log into the server using
 the DNS name and the IP address.
 
