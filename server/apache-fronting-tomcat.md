@@ -93,6 +93,9 @@ For more SSL certificate info see
 Usa a TLS/SSL certificate from
 [Let’s Encrypt](https://letsencrypt.org/) for the Apache server.
 
+*This section uses the DNS name `biobank.cbsr.ualberta.ca` as an
+example. Please substitute it with the DNS name for your server.*
+
 1. Add the repository:
 
     ```sh

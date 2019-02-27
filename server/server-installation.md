@@ -22,7 +22,7 @@ now the server has been installed on stand alone servers and also on
 Prior to deploying a server, the following software packages have to
 be installed:
 
-1.  Oracle Java SE Development Kit 6. Please see the instructions
+1.  Oracle Java SE Development Kit 7. Please see the instructions
     given below on how to configure Java on your Ubuntu. For other
     distributions please refer to it's documentation. Please do not
     use OpenJDK as the application will not work correctly.
@@ -30,12 +30,12 @@ be installed:
 1.  Install the required packages with the following command:
 
     ```sh
-    sudo apt-get install mysql-server apache2 libapache2-mod-jk libapache2-mod-security2 \
-                         perl zip unzip libterm-readkey-perl openssl gettext
-
+    sudo apt-get install mysql-server apache2 libapache2-mod-jk \
+                         libapache2-mod-security2 perl zip unzip \
+                         libterm-readkey-perl openssl gettext
     ```
 
-    Apache - Apache is required to isolate the Tomcat server from attacks.
+    The Apache Web Server is required to isolate the Tomcat server from attacks.
 
 
 ## Installation
@@ -62,7 +62,7 @@ be installed:
 
 1.  Download and install the Biobank server package:
 
-    It can be downloded from here: https://biobank.cbsr.ualberta.ca/server/BioBank-3.10.5/
+    It can be downloded from here: https://biobank.cbsr.ualberta.ca/server/BioBank-3.12.0/
 
     ```sh
 	sudo dpkg -i biobank-server-<version>.deb
@@ -75,10 +75,15 @@ be installed:
     need to be run to configure the server for your installation. More
     details are given below.
 
+1.  Required environment variables to run Apache Tomcat are defined in
+    `/opt/tomcat/.bash_profile`. Ensure these variables have been
+    defined in your shell instance.
+
 1.  Move the Tomcat startup script so that the server can be started as
     a service.
 
     ```sh
+    cd /opt/tomcat
 	sudo mv tomcat.service /etc/systemd/system/
     sudo chown root:root /etc/systemd/system/tomcat.service
     sudo systemctl daemon-reload
@@ -142,9 +147,6 @@ be installed:
        the MySQL server.
 
     1. The password for the user name.
-
-    1. The password for the Tomcat Web Console and JMX Console. They
-       will both use the same password.
 
     1. If the database has not been initialized you will prompted to
        do so.

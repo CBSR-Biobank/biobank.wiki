@@ -6,7 +6,7 @@ Oracle's Java SE is not included in the official Linux repositories
 due to license problems created by Oracle. However, it can still be
 installed on Linux.
 
-1.  Download Oracle Java Java SE Development Kit from here (6u45 is
+1.  Download Oracle Java Java SE Development Kit from here (7u80 is
     the latest):
 
     ```
