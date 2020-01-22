@@ -96,6 +96,8 @@ Usa a TLS/SSL certificate from
 *This section uses the DNS name `biobank.cbsr.ualberta.ca` as an
 example. Please substitute it with the DNS name for your server.*
 
+## Port 80 Open
+
 1. Add the repository:
 
     ```sh
@@ -151,3 +153,29 @@ Sgh5jjQE3e+VGbPNOkMbMCsKbfJfFDdP4TVtbVHCReSFtXZiXn7G9ExC6aY37WsL
 
 For the server at `biobank.cbsr.ualberta.ca` this was added to the
 file `/etc/letsencrypt/live/biobank.cbsr.ualberta.ca/fullchain.pem`.
+
+## Port 80 Behind Firewall
+
+Using [Acme Shell script](https://github.com/Neilpang/acme.sh/blob/master/README.md#1-how-to-install).
+
+1. Switch to the `root` user and install using `curl`:
+
+    ```sh
+    sudo -i
+    curl https://get.acme.sh | sh
+    ```
+
+1. Logout of the `root` shell.
+
+1. Switch to the `root` user again, and install certificate:
+
+    ```sh
+    sudo -i
+    .acme.sh/acme.sh --issue --alpn --pre-hook "systemctl stop apache2" --post-hook "systemctl start apache2" -d biobank.cbsr.ualberta.ca
+    systemctl start apache2
+    ```
+1. Restart the Apache server:
+
+    ```sh
+    sudo systemctl start apache2
+    ```
