@@ -114,11 +114,11 @@ be installed:
 
     ```sh
     CREATE DATABASE biobank;
-	CREATE USER 'biobank_user'@'localhost' IDENTIFIED BY 'biobank_pasword';
+	CREATE USER 'biobank_user'@'localhost' IDENTIFIED BY 'biobank_password';
     GRANT ALL PRIVILEGES ON biobank.* TO 'biobank_user'@'localhost' WITH GRANT OPTION;
 	```
 
-    `biobank_user` and `biobank_pasword` should be replaced with the
+    `biobank_user` and `biobank_password` should be replaced with the
     username and password you would like to use in your configuration.
 
 1.  Configure time zone information on the MySQL server:
