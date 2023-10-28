@@ -15,11 +15,15 @@ Biobank client will not overwrite your current Java installation.
 
 1.  Download and install this file:
 
-    [Microsoft Visual C++ 2010 SP1 Redistributable Package
-    (x86)](https://www.microsoft.com/en-ca/download/details.aspx?id=26999)
+    [Microsoft Visual C++ Redistributable Package
+    (x86)](https://aka.ms/vs/17/release/vc_redist.x86.exe)
 
     You only need to do this once. If you've previously installed the
     Biobank client the computer you can skip this step.
+
+    Also see this page for more infomation:
+
+    * [Microsoft Visual C++ Redistributable latest supported downloads](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#visual-studio-2015-2017-2019-and-2022)
 
 1.  Create a folder where you want to store the Biobank client
     software. This folder is referred to as the **client folder**
