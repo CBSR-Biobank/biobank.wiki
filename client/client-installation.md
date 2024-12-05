@@ -82,39 +82,7 @@ perform these steps._**
 
 ## Mac OSX or Linux
 
-Ensure that you use the correct version for your Mac OSX or Linux if
-you are running the 64 bit version of the operating system.
-
-1.  Create a directory to hold the contents of the client software.
-    This directory is referred to as the **client directory** below.
-
-    *For example, this can be `/opt/BioBank_v3.10.5`.*
-
-1.  Move the file downloaded in the previous step to your *client
-    directory* and extract it (the client software file is a ZIP
-    archive). After unzipping, your *client directory* should have a
-    `BioBank` sub directory.
-
-    *I.e. you will have a directory named `/opt/BioBank_v3.10.5/BioBank`.*
-
-1.  Please download the client that matches your computer's operating
-    system from here:
-
-    [Biobank v3.10.5](https://biobank.cbsr.ualberta.ca/client/BioBank-3.10.5/)
-
-1.  You need to install a Java 6 runtime environment that corresponds
-    to your operating system. Please see the following web page for
-    download instructions:
-    [Java SE Runtime Environment 6 Downloads](http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html#jdk-6u45-oth-JPR).
-
-    If you have a different version of the Java JRE installed on your system, you can install the
-    Java 6 JRE to the `jre` folder of the installation directory. I.e. on Linux it should be
-    installed to `/opt/BioBank/BioBank/jre`.
-
-The Biobank client application is now installed and ready to run.
-
-*You can run the application by typing the following command into the
-command line: `/opt/BioBank_v3.10.5/BioBank/BioBank &`.*
+The Max and Linux Versions have been discontinued.
 
 
 ## Firewall Information
