@@ -82,7 +82,7 @@ perform these steps._**
 
 ## Mac OSX or Linux
 
-The Max and Linux Versions have been discontinued.
+The Mac OSX and Linux Versions have been discontinued.
 
 
 ## Firewall Information
